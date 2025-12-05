@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Communication Application</title>
+    <link rel="stylesheet" href="./CSS/bootstrap.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script src="./JS/bootstrap.bundle.js"></script>
+  </head>
+  <body class="bg-gradient-custom"
+  >
+    <div
+      class="container min-vh-100 d-flex align-items-center justify-content-center py-5"
+    >
+      <div
+        class="card shadow-lg border-0"
+        style="max-width: 500px; width: 100%; border-radius: 20px"
+      >
+        <div class="card-body p-5">
+          <!-- Header -->
+          <div class="text-center mb-4">
+            <h2 class="fw-bold text-primary mb-2">Login</h2>
+            <p class="text-muted">Welcome back! Please login to continue</p>
+          </div>
+
+          <!-- Login Form -->
+          <form id="loginForm" onsubmit="return checkLogin()" novalidate>
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold"
+                >Email Address</label
+              >
+              <input
+                type="email"
+                class="form-control form-control-lg"
+                id="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+
+            <div class="mb-4">
+              <label for="password" class="form-label fw-semibold"
+                >Password</label
+              >
+              <input
+                type="password"
+                class="form-control form-control-lg"
+                id="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+
+            <div class="d-grid mb-3">
+              <button
+                type="submit"
+                class="btn btn-primary btn-lg shadow rounded-pill"
+              >
+                <strong>LOGIN</strong>
+              </button>
+            </div>
+          </form>
+
+          <!-- Divider -->
+          <div class="text-center my-3">
+            <small class="text-muted">Don't have an account?</small>
+          </div>
+
+          <!-- Register Link -->
+          <div class="d-grid">
+            <a
+              href="register.html"
+              class="btn btn-outline-secondary btn-lg rounded-pill"
+            >
+              Create New Account
+            </a>
+          </div>
+
+          <!-- Back to Home -->
+          <div class="text-center mt-4">
+            <a href="index.html" class="text-decoration-none text-muted">
+              <small>← Back to Home</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./JS/utils.js"></script>
+    <script src="./JS/auth.js"></script>
+  </body>
+</html>

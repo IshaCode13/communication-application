@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Chat - Communication Application</title>
+    <link rel="stylesheet" href="./CSS/bootstrap.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script src="./JS/bootstrap.bundle.js"></script>
+</head>
+<body class="bg-gradient-custom">
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="loginSuccessful.html">💬 Communication Application</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="groupChat.html">💭 Group Chat</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="manageDocuments.html">📄 Manage Documents</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="userList.html">👥 Manage Users</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <span class="navbar-text text-white me-3">
+                            Logged in as: <strong><span id="currentUserEmail"></span></strong>
+                        </span>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#logoutModal">🚪 Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Logout Confirmation Modal -->
+    <div class="modal fade" id="logoutModal" tabindex="-1" aria-labelledby="logoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-warning text-dark">
+                    <h5 class="modal-title" id="logoutModalLabel">⚠️ Confirm Logout</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="mb-0">Are you sure you want to logout?</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="confirmLogout()">Yes, Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-12">
+                <div class="card shadow border-0">
+                    <div class="card-header bg-primary text-white">
+                        <h3 class="mb-0">💭 Group Chat</h3>
+                        <small>Logged in as: <span id="currentUserEmail" class="fw-bold"></span></small>
+                    </div>
+                    <div class="card-body p-0">
+                        <!-- Chat Messages Container -->
+                        <div class="chat-container" id="chatContainer">
+                            <div id="messagesArea">
+                                <!-- Messages will be loaded here -->
+                            </div>
+                            <div id="emptyState" class="text-center py-5 d-none">
+                                <div class="display-3 text-muted">💬</div>
+                                <h5 class="text-muted mt-3">No messages yet</h5>
+                                <p class="text-muted">Be the first to send a message!</p>
+                            </div>
+                        </div>
+
+                        <!-- Message Input -->
+                        <div class="message-input-container">
+                            <form id="messageForm" onsubmit="return sendMessage()">
+                                <div class="input-group">
+                                    <input
+                                        type="text"
+                                        class="form-control form-control-lg"
+                                        id="messageInput"
+                                        placeholder="Type your message here..."
+                                        required
+                                    />
+                                    <button type="submit" class="btn btn-primary btn-lg px-4">
+                                        <strong>Send 📤</strong>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    </div>
+
+    <script src="./JS/utils.js"></script>
+    <script src="./JS/chat.js"></script>
+    <script>
+        // Initialize page on load
+        window.onload = initGroupChat;
+    </script>
+</body>
+</html>

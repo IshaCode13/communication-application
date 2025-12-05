@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Communication Application</title>
+    <link rel="stylesheet" href="./CSS/bootstrap.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <script src="./JS/bootstrap.bundle.js"></script>
+  </head>
+  <body class="bg-gradient-custom">
+    <div class="container min-vh-100 d-flex align-items-center justify-content-center py-5">
+      <div class="card shadow-lg border-0" style="max-width: 550px; width: 100%; border-radius: 20px;">
+        <div class="card-body p-5">
+          <!-- Header Section -->
+          <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-3" style="color: #667eea;">
+              Welcome to Users Module 💬 
+            </h1>
+            <p class="text-muted">Choose an option to continue</p>
+          </div>
+          
+          <!-- Divider -->
+          <hr class="my-4 opacity-25">
+          
+          <!-- Login Section -->
+          <div class="mb-4">
+            <h5 class="text-uppercase fw-bold text-secondary mb-3 text-center" style="letter-spacing: 1px; font-size: 0.9rem;">
+              Existing Users
+            </h5>
+            <div class="d-grid">
+              <button class="btn btn-lg text-white shadow" 
+                      style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 50px; padding: 15px;" 
+                      onclick="location.href='login.html'">
+                <strong>LOGIN</strong>
+              </button>
+            </div>
+          </div>
+          
+          <!-- Divider -->
+          <div class="text-center my-4">
+            <span class="badge bg-light text-secondary px-3 py-2">OR</span>
+          </div>
+          
+          <!-- Register Section -->
+          <div>
+            <h5 class="text-uppercase fw-bold text-secondary mb-3 text-center" style="letter-spacing: 1px; font-size: 0.9rem;">
+              New Users
+            </h5>
+            <div class="d-grid">
+              <button class="btn btn-lg text-white shadow" 
+                      style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 50px; padding: 15px;" 
+                      onclick="location.href='register.html'">
+                <strong>REGISTER</strong>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
